@@ -25,13 +25,13 @@ This is just a quick place to track where I currently am in my studies, and whic
 
 It is Currently **Year 2 Semester 1**
 
-| Module  | Notes Complete Up To                                 |
-| ------- | ---------------------------------------------------- |
-| COMP201 | [[Lecture 15 - Coupling, Cohesion, & Encapsulation]] |
-| COMP207 | [[Lecture 11 - Deadlocks and Relational Algebra]]    |
-| COMP219 | [[Lecture 5 - Safety and Reliability]]               |
-| COMP221 | Doesn't really count                                 |
-| COMP229 | [[Lecture 15 - Linear Regression]]                   |
+| Module  | Notes Complete Up To                              |
+| ------- | ------------------------------------------------- |
+| COMP201 | [[Lecture 16 - Architectural Design]]             |
+| COMP207 | [[Lecture 11 - Deadlocks and Relational Algebra]] |
+| COMP219 | [[Lecture 5 - Safety and Reliability]]            |
+| COMP221 | Doesn't really count                              |
+| COMP229 | [[Lecture 16 - Metric Axioms]]                    |
 The above table simply states the latest lecture that is part of an unbroken chain of complete lectures starting at lecture 1. 
 
 There may be later complete notes if the content for a note is relevant for an assignment or test that carries some higher time pressure with it, hence why I may complete that note before the next consecutive one.
